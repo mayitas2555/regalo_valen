@@ -4,7 +4,7 @@
 // ===================================================
 
 // Fecha de desbloqueo
-const unlockDate = new Date("2026-07-10T00:48:00");
+const unlockDate = new Date("2026-07-14T00:00:00");
 
 // Elementos HTML
 const days = document.getElementById("days");
